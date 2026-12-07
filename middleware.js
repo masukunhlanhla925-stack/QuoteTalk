@@ -336,7 +336,7 @@ box-shadow:0 6px 18px rgba(217,56,43,.35),inset 0 1px 0 rgba(255,255,255,.35);tr
 <p class="sub">Say what the job involves and the prices. Get a clean quotation.</p>
 </div>
 <div class="side noprint">
-<a class="pro" id="upg" href="/https://buy.stripe.com/8x2eVd5f6bsfbeA0C08k804" target="_blank" rel="noopener noreferrer"><span class="st" aria-hidden="true">★</span>Upgrade to Pro — $49.99/mo + gst </a>
+<a class="pro" id="upg" href="https://buy.stripe.com/8x2eVd5f6bsfbeA0C08k804" target="_blank" rel="noopener noreferrer"><span class="st" aria-hidden="true">★</span>Upgrade to Pro — $49.99/mo + gst </a>
 <div class="meter" id="meter" aria-live="polite"></div>
 <button class="lk" id="lk">Already subscribed? Enter your licence code</button>
 </div>
