@@ -47,7 +47,7 @@ async function stripeGet(path) {
 // ---- subscription helpers -------------------------------------------------------------------
 // Only this plan unlocks Pro (your QuoteTalk Pro $20/month price). Not a secret, so it lives in the code;
 // a STRIPE_PRICE_ID setting in Vercel, if you add one, overrides it.
-const PRO_PRICE_ID = "plan-OFXZh-bZz299EVWr";
+const PRO_PRICE_ID = "price_1Ujw0pI2rEdeoVvnd0vdMMIN";
 const priceOk = (sub) => {
   const want = env("STRIPE_PRICE_ID") || PRO_PRICE_ID;
   return ((sub.items && sub.items.data) || []).some((i) => (i.price && i.price.id === want) || (i.plan && i.plan.id === want));
@@ -336,7 +336,7 @@ box-shadow:0 6px 18px rgba(217,56,43,.35),inset 0 1px 0 rgba(255,255,255,.35);tr
 <p class="sub">Say what the job involves and the prices. Get a clean quotation.</p>
 </div>
 <div class="side noprint">
-<a class="pro" id="upg" href="https://buy.stripe.com/3cIbJ1fTK8g396sacA8k800" target="_blank" rel="noopener noreferrer"><span class="st" aria-hidden="true">★</span>Upgrade to Pro — $20/mo + GST</a>
+<a class="pro" id="upg" href="/https://buy.stripe.com/8x2eVd5f6bsfbeA0C08k804" target="_blank" rel="noopener noreferrer"><span class="st" aria-hidden="true">★</span>Upgrade to Pro — $49.99/mo + gst </a>
 <div class="meter" id="meter" aria-live="polite"></div>
 <button class="lk" id="lk">Already subscribed? Enter your licence code</button>
 </div>
@@ -408,7 +408,7 @@ box-shadow:0 6px 18px rgba(217,56,43,.35),inset 0 1px 0 rgba(255,255,255,.35);tr
 <div class="ic" aria-hidden="true">★</div>
 <h2 id="mt">You’ve used your 3 free quotes!</h2>
 <p>Upgrade to Pro for unlimited access.</p>
-<a class="pro" id="mup" href="https://buy.stripe.com/3cIbJ1fTK8g396sacA8k800" target="_blank" rel="noopener noreferrer"><span class="st" aria-hidden="true">★</span>Upgrade to Pro — $20/mo + GST</a>
+<a class="pro" id="mup" href="https://buy.stripe.com/https://buy.stripe.com/8x2eVd5f6bsfbeA0C08k804" target="_blank" rel="noopener noreferrer"><span class="st" aria-hidden="true">★</span>Upgrade to Pro — $49.99/mo + gst </a>
 <button class="later" id="ml">Maybe later</button>
 <button class="later" id="mlk">Already subscribed? Enter your licence code</button>
 </div>
