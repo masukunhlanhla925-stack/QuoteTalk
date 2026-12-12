@@ -408,7 +408,7 @@ box-shadow:0 6px 18px rgba(217,56,43,.35),inset 0 1px 0 rgba(255,255,255,.35);tr
 <div class="ic" aria-hidden="true">★</div>
 <h2 id="mt">You’ve used your 3 free quotes!</h2>
 <p>Upgrade to Pro for unlimited access.</p>
-<a class="pro" id="mup" href="https://buy.stripe.com/7sYdR94b21RFfuQ2K88k805" target="_blank" rel="noopener noreferrer"><span class="st" aria-hidden="true">★</span>Upgrade to Pro — $29.99/month </a>
+<a class="pro" id="upg" href="https://buy.stripe.com/7sYdR94b21RFfuQ2K88k805" target="_blank" rel="noopener noreferrer"><span class="st" aria-hidden="true">★</span>Upgrade to Pro — $29.99/month </a>
 <button class="later" id="ml">Maybe later</button>
 <button class="later" id="mlk">Already subscribed? Enter your licence code</button>
 </div>
